@@ -1,0 +1,4 @@
+[0]
+SchematicSVG = "0.14"
+Unitful = "1"
+julia = "1.10.0-1"
