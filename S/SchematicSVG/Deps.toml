@@ -1,0 +1,4 @@
+["0.15-0"]
+Cairo_jll = "83423d85-b0ee-5818-9007-b63ccbeb887a"
+Glib_jll = "7746bdde-850d-59dc-9ae8-88ece973131d"
+Librsvg_jll = "925c91fb-5dd6-59dd-8e8c-345e74382d89"
