@@ -5,3 +5,9 @@ Markdown = "d6f4376e-aef5-505a-96c1-9c027394607a"
 Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 SchematicSVG = "fe0f8afc-60ab-40bb-850f-aaaf3f1447e3"
 Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
+
+["0.3-0"]
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+StableRNGs = "860ef19b-820b-49d6-a774-d7a799459cd3"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
