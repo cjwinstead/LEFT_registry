@@ -11,5 +11,6 @@ description = "Julia registry for LEFT Lab projects."
 7cf7bbf8-47d1-49f4-bd88-44f45eb9e858 = { name = "DRAM_lab", path = "D/DRAM_lab" }
 97c0b0a4-0edd-47e8-a230-2da741dcc35e = { name = "MOS_amplifier_configurations", path = "M/MOS_amplifier_configurations" }
 9eb4ed94-bc8c-4e21-9290-b29d7d18d261 = { name = "Dojuboga", path = "D/Dojuboga" }
+e3c74ff3-1ecc-43ed-ab6b-3b628982af9d = { name = "TidyUnits", path = "T/TidyUnits" }
 e5273344-b899-41b4-99af-ab6afa36ffd8 = { name = "DojubogaWeb", path = "D/DojubogaWeb" }
 fe0f8afc-60ab-40bb-850f-aaaf3f1447e3 = { name = "SchematicSVG", path = "S/SchematicSVG" }
