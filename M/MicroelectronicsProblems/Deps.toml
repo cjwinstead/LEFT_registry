@@ -11,3 +11,6 @@ Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
 SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
 StableRNGs = "860ef19b-820b-49d6-a774-d7a799459cd3"
 TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+
+["0.4.1-0"]
+TidyUnits = "e3c74ff3-1ecc-43ed-ab6b-3b628982af9d"

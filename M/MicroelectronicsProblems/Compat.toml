@@ -8,3 +8,6 @@ SchematicSVG = "0.14"
 ["0.3-0"]
 SchematicSVG = "0.14-0.15"
 StableRNGs = "1"
+
+["0.4.1-0"]
+TidyUnits = "0.1"
